@@ -28,9 +28,30 @@
 | ID | Slot |
 |----|------|
 | 1 | Head |
-| 1 | Shoulders |
-| 1 | HEAD |
-| 1 | HEAD |
-| 1 | HEAD |
-| 1 | HEAD |
-| 1 | HEAD |
+| 2 | Shoulders |
+| 3 | Back|
+| 4 | Chest |
+| 5 | Wrists |
+| 6 | Hands |
+| 7 | Waist |
+| 8 | Legs |
+| 9 | Feet |
+| 10 | Ring 1 |
+| 11 | Ring 2 |
+| 12 | Trinket 1 |
+| 13 | Trinket 2 |
+| 14 | Main Hand |
+| 15 | Off-Hand |
+| 16 | Other slot hand |
+
+### Quality
+
+| ID | Quality |
+|----|---------|
+| 0 | Grey (Very common) |
+| 1 | White (Common) |
+| 2 | Green (Uncommon) |
+| 3 | Blue (Rare) |
+| 4 | Purple (Epic) |
+| 5 | Gold (Very epic) |
+| 6 | Orange (Legendary) |
