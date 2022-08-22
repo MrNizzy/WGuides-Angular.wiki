@@ -42,7 +42,7 @@
 | 13 | Trinket 2 |
 | 14 | Main Hand |
 | 15 | Off-Hand |
-| 16 | Other slot hand |
+| 16 | Distance |
 
 ### Quality
 
