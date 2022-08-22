@@ -31,18 +31,20 @@
 | 2 | Shoulders |
 | 3 | Back|
 | 4 | Chest |
-| 5 | Wrists |
-| 6 | Hands |
-| 7 | Waist |
-| 8 | Legs |
-| 9 | Feet |
-| 10 | Ring 1 |
-| 11 | Ring 2 |
-| 12 | Trinket 1 |
-| 13 | Trinket 2 |
-| 14 | Main Hand |
-| 15 | Off-Hand |
-| 16 | Distance |
+| 5 | Shirt |
+| 6 | Tabard |
+| 7 | Wrists |
+| 8 | Hands |
+| 9 | Waist |
+| 10 | Legs |
+| 11 | Feet |
+| 12 | Ring 1 |
+| 13 | Ring 2 |
+| 14 | Trinket 1 |
+| 15 | Trinket 2 |
+| 16 | Main Hand |
+| 17 | Off-Hand |
+| 18 | Distance |
 
 ### Quality
 
