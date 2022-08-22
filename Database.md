@@ -58,3 +58,28 @@
 | 4 | Purple (Epic) |
 | 5 | Gold (Very epic) |
 | 6 | Orange (Legendary) |
+
+## gems_class
+
+| Column | Type | Description |
+|--------|------|-------------|
+| id | int | ID unique |
+| id_reference | int | ID of the guide |
+| name | varchar(255) | gem name |
+| slot_gem | int | ID gem slot |
+| quality | int | ID quality of the item |
+| source_image | varchar(255) | URL image of the item |
+| link | varchar(255) | URL of the item (cavern of the time) |
+
+### slot_gem
+
+| ID | Slot |
+|----|------|
+| 1 | Meta |
+| 2 | Red |
+| 3 | Yellow |
+| 4 | Blue |
+| 5 | Orange |
+| 6 | Green |
+| 7 | Purple |
+| 8 | Prisma |
