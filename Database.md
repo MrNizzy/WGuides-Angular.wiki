@@ -83,3 +83,24 @@
 | 6 | Green |
 | 7 | Purple |
 | 8 | Prisma |
+
+## glyphs_class
+
+| Column | Type | Description |
+|--------|------|-------------|
+| id | int | ID unique |
+| id_reference | int | ID of the guide |
+| name | varchar(255) | glyph name |
+| priority | int | ID glyph priority |
+| quality | int | ID quality of the item |
+| description_use | varchar(1000) | When is use it? |
+| source_image | varchar(255) | URL image of the item |
+| link | varchar(255) | URL of the item (cavern of the time) |
+
+### priority
+
+| ID | Type |
+|----|------|
+| 1 | Prime |
+| 2 | Major |
+| 3 | Minor |
